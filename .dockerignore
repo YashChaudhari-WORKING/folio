@@ -1,0 +1,16 @@
+node_modules
+.next
+.data
+.git
+.agents
+.codex
+.env
+.env.*
+!.env.example
+delivery
+test-results
+playwright-report
+*.tsbuildinfo
+*.zip
+*.mp4
+*.webm
